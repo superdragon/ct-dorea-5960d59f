@@ -1,0 +1,16 @@
+# editor ignore
+.idea/
+.vscode/
+
+# cargo ignore
+target/
+vendor/
+
+# system ignore
+.DS_Store
+
+# docker dev
+.devcontainer/
+
+# .env data
+.env/
